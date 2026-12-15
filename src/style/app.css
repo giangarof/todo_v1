@@ -1,0 +1,107 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: "Inter", "Segoe UI", sans-serif;
+	background-color: #c9d8fb59;
+	color: #252b42;
+}
+
+.app-container {
+	min-height: 100vh;
+	padding: 50px;
+	/* max-width: 1500px; */
+	/* margin: 0 auto; */
+}
+
+/* Header */
+
+.app-header {
+	margin-bottom: 40px;
+}
+
+.app-header h1 {
+	font-size: 32px;
+	font-weight: 750;
+	color: #252b42;
+	margin-bottom: 8px;
+}
+
+.app-header p {
+	font-size: 15px;
+	color: #858ba0;
+}
+
+/* Main layout */
+
+.todo-layout {
+	display: grid;
+	grid-template-columns: 400px 1fr;
+	gap: 30px;
+	align-items: start;
+}
+
+/* Form section */
+
+.todo-form-section {
+	background-color: #ffffff;
+	padding: 28px;
+	border-radius: 16px;
+	box-shadow: 0 5px 25px rgba(30, 40, 80, 0.05);
+	border: 1px solid #edf0f6;
+}
+
+/* Todo list section */
+
+.todo-list-section {
+	background-color: #ffffff;
+	min-height: 350px;
+	padding: 28px;
+	border-radius: 18px;
+	box-shadow: 0 5px 25px rgba(30, 40, 80, 0.05);
+	border: 1px solid #edf0f6;
+}
+
+.todo-list-section h2 {
+	font-size: 21px;
+	font-weight: 700;
+	margin-bottom: 25px;
+	color: #252b42;
+}
+
+.empty-message {
+	text-align: center;
+	color: #a0a5b5;
+	font-size: 14px;
+	padding: 70px 15px;
+}
+
+/* Responsive design */
+
+@media (max-width: 850px) {
+	.app-container {
+		padding: 35px 5%;
+	}
+
+	.todo-layout {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (max-width: 480px) {
+	.app-container {
+		padding: 25px 16px;
+	}
+
+	.app-header h1 {
+		font-size: 27px;
+	}
+
+	.todo-form-section,
+	.todo-list-section {
+		padding: 20px;
+	}
+}

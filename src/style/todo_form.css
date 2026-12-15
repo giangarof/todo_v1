@@ -1,0 +1,73 @@
+.todo-form {
+	width: 100%;
+}
+
+.todo-form h1 {
+	font-size: 25px;
+	font-weight: 750;
+	color: #252b42;
+	margin-bottom: 6px;
+}
+
+.form-subtitle {
+	color: #9298aa;
+	font-size: 14px;
+	margin-bottom: 28px;
+}
+
+.todo-form form {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.todo-form label {
+	font-size: 14px;
+	font-weight: 600;
+	color: #454b60;
+}
+
+.todo-form input {
+	width: 100%;
+	padding: 13px 15px;
+	border: 1px solid #e2e5ee;
+	border-radius: 9px;
+	background-color: #fafbfe;
+	color: #252b42;
+	font-size: 14px;
+	outline: none;
+	transition: all 0.2s ease;
+}
+
+.todo-form input::placeholder {
+	color: #adb2c0;
+}
+
+.todo-form input:focus {
+	border-color: #7167e8;
+	background-color: #ffffff;
+	box-shadow: 0 0 0 3px rgba(113, 103, 232, 0.12);
+}
+
+.todo-form button {
+	width: 100%;
+	padding: 13px;
+	margin-top: 8px;
+	border: none;
+	border-radius: 9px;
+	background-color: #6558d9;
+	color: #ffffff;
+	font-size: 14px;
+	font-weight: 650;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.todo-form button:hover {
+	background-color: #5144c5;
+	transform: translateY(-1px);
+}
+
+.todo-form button:active {
+	transform: translateY(0);
+}
